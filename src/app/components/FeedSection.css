@@ -1,0 +1,36 @@
+.feed-section {
+  background: #18171f;
+  padding: 60px 20px;
+  min-height: 100vh;
+  color: #f4f4f7;
+}
+
+.feed-heading {
+  text-align: center;
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 25px;
+  color: #e4e4e9;
+}
+
+.feed-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 550px;
+  margin: auto;
+}
+
+.loading {
+  text-align: center;
+  margin: 20px 0;
+  font-size: 14px;
+  opacity: 0.75;
+}
+
+.end-text {
+  text-align: center;
+  margin-top: 30px;
+  font-size: 15px;
+  opacity: 0.6;
+}

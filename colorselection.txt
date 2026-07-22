@@ -1,0 +1,24 @@
+🌊 Final Approved Color Palette — Option C
+
+
+🎤 Branding
+Purpose	Color	Notes
+Primary Accent	#0074E4	Actions, links, voting buttons
+Secondary Accent	#00A8E8	Hovers and highlights
+
+
+🌓 Backgrounds
+Type	Color
+Main Background	#0E1525 (deep navy)
+Surface/Card	#1B2336
+Dividers/Borders	#263147
+✍️ Text Colors
+Level	Color
+Primary Text	#EAF1FF
+Secondary Text	#9AA3B9
+
+
+✅ Status Colors (for alerts & UX feedback)
+Success: #4CAF50
+Warning: #FF9800
+Error: #D62828

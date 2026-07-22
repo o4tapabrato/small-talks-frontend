@@ -1,0 +1,101 @@
+.hero-container {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+  background: #0e1525;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Scrolling Background */
+.scrolling-wrapper {
+  display: flex;
+  gap: 22px;
+  position: absolute;
+  width: max-content;
+  animation: glide 22s linear infinite;
+  opacity: 0.70;
+}
+
+@keyframes glide {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+/* Activity Cards */
+.activity-card {
+  width: 450px;
+  height: 400px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-start;
+  font-size: 28px;
+  font-weight: 700;
+  color: #fff;
+  padding: 18px;
+  border-radius: 20px;
+  transition: transform 0.3s ease;
+}
+
+.activity-card:hover {
+  transform: translateY(-12px) scale(1.05);
+}
+
+/* Overlay Panel */
+.hero-overlay {
+  position: relative;
+  z-index: 5;
+  text-align: center;
+  padding: 20px;
+  backdrop-filter: blur(8px);
+  background: rgba(14, 21, 37, 0.45);
+  border-radius: 20px;
+}
+
+.hero-overlay h1 {
+  color: #fff;
+  font-size: 52px;
+  max-width: 680px;
+  margin: auto;
+}
+
+.hero-overlay p {
+  color: #d5d9e0;
+  font-size: 20px;
+  margin-top: 10px;
+  max-width: 520px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Buttons */
+.btn-primary,
+.btn-secondary {
+  padding: 14px 32px;
+  margin: 20px 10px 0;
+  border: none;
+  font-size: 18px;
+  border-radius: 14px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.btn-primary {
+  background: #00a9ff;
+  color: #fff;
+}
+
+.btn-primary:hover {
+  background: #008ed1;
+}
+
+.btn-secondary {
+  background: transparent;
+  color: #fff;
+  border: 2px solid rgba(255,255,255,0.4);
+}
+
+.btn-secondary:hover {
+  border-color: #fff;
+}
